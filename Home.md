@@ -1,6 +1,6 @@
 # Bem vindo!
 
-## GenBook é um projeto desenvolvido para oferecer aos bibliotecários maior controle sobre emprestimos de livros e materiais e melhor transparência sobre onde e com quem eles estão.
+GenBook é um projeto desenvolvido para oferecer aos bibliotecários maior controle sobre emprestimos de livros e materiais e melhor transparência sobre onde e com quem eles estão.
 
 1. Descrição
 
