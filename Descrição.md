@@ -31,15 +31,13 @@ Com a implementação do GenBook, espera-se uma melhoria significativa na organi
 
 O desenvolvimento do GenBook será realizado utilizando as seguintes tecnologias:
 
-* Backend: PHP
+*  PHP
 
-* Banco de Dados: MySQL
+*  PostgreSQL
 
-* Autenticação: PHP com JWT
+*  Bootstrap
 
-* Frontend: Bootstrap
-
-* Infraestrutura: Docker e Docker Compose
+*  Docker e Docker Compose
 
 
 
