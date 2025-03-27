@@ -18,7 +18,7 @@ O GenBook oferece um conjunto de funcionalidades essenciais para bibliotecários
 
 * Cadastro de alunos e professores
 
-* Relatórios de empréstimos e devoluções (se der tempo)
+* Relatórios de empréstimos e devoluções 
 
 ## 💥 Impacto Esperado
 
