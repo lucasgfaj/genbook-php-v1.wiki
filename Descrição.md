@@ -1,6 +1,3 @@
-## 🎥 Video de apresentação
-[YouTube - Explicando a Ideia do Projeto](https://github.com/lucasgfaj/genbook/wiki/Descrição)
-
 ## 🔥 Tema do sistema
 GenBook é um sistema de gestão de bibliotecas voltado para escolas e instituições de ensino. Ele foi criado para otimizar o gerenciamento de livros, materiais escolares e empréstimos, garantindo um controle eficiente dos recursos disponíveis e facilitando o acesso dos alunos e professores aos itens da biblioteca.
 O projeto visa resolver problemas comuns de bibliotecas escolares, como a falta de um controle estruturado de empréstimos, dificuldades na gestão de usuários e materiais, além da necessidade de automação para melhorar a organização e reduzir erros no processo de devolução e aplicação de multas.
