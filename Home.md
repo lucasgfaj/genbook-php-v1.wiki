@@ -2,6 +2,7 @@
 
 GenBook é um projeto desenvolvido para oferecer aos bibliotecários maior controle sobre emprestimos de livros e materiais e melhor transparência sobre onde e com quem eles estão.
 
-**1**.    🔗 [Descrição](https://github.com/lucasgfaj/genbook/wiki/Descrição)<br>
+**1**. 🔗 [Descrição](https://github.com/lucasgfaj/genbook/wiki/Descrição)<br>
+**2**. 🔗 [Diagramas de Atividades]
 **10**. 🔗 [Mantenedores](https://github.com/lucasgfaj/genbook/wiki/Mantenedores)
 
