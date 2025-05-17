@@ -5,5 +5,6 @@ GenBook é um projeto desenvolvido para oferecer aos bibliotecários maior contr
 **1**. 📝 [Descrição](https://github.com/lucasgfaj/genbook/wiki/1.-Descrição)<br>
 **2**. 🧩 [Diagramas de Atividades](https://github.com/lucasgfaj/genbook/wiki/2.-Diagramas-de-Atividades)<br>
 **3**. ⛁ [Modelagem do Banco de Dados](https://github.com/lucasgfaj/genbook/wiki/3.-Modelagem-do-Banco-de-Dados)<br>
+**4**. 🔐 [Autenticação e Área Restrita](https://github.com/lucasgfaj/genbook/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-Restrita)<br>
 **10**. 🧑‍💻 [Mantenedores](https://github.com/lucasgfaj/genbook/wiki/10.-Mantenedores)
 
