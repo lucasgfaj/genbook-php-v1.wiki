@@ -9,5 +9,6 @@ GenBook é um projeto desenvolvido para oferecer aos bibliotecários maior contr
 **5**. 🆕 [CRUD](https://github.com/lucasgfaj/genbook/wiki/5.-CRUD)<br>
 **6**. ↔️ [NxN e 1xN](https://github.com/lucasgfaj/genbook/wiki/6.-NxN-e-1xN)<br>
 **7**. 📤 [Upload de Imagem](https://github.com/lucasgfaj/genbook/wiki/7.-Upload-de-Imagem)<br>
-**10**. 🧑‍💻 [Mantenedores](https://github.com/lucasgfaj/genbook/wiki/10.-Mantenedores)
+**8**. 📡 [Ajax]()<br>
+**9**. 🧑‍💻 [Mantenedores](https://github.com/lucasgfaj/genbook/wiki/10.-Mantenedores)
 
